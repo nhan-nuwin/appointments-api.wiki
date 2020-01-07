@@ -1,6 +1,6 @@
 Welcome to the appointments-api wiki!
 
-Backend - [Nodejs](https://nodejs.org/en/) [Express](https://expressjs.com/)
+Backend - [Nodejs](https://nodejs.org/en/), [Express](https://expressjs.com/)
 
 Database - [MySQL 5.7](https://dev.mysql.com/downloads/mysql/5.7.html)
 
